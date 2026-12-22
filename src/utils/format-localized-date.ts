@@ -42,7 +42,9 @@ const DATE_LOCALE_MAP: Record<string, string> = {
     my: 'my-MM',
     mt: 'mt-MT',
     'zh-tw': 'zh-TW',
-    fil: 'fil-PH'
+    fil: 'fil-PH',
+    bn: 'bn-BD',
+    ur: 'ur-PK'
 };
 
 const normalizeLanguage = (targetLang: string) => {
